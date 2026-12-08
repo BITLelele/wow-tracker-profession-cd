@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+@theme {
+  --color-wow-bg: #0c0e12;
+  --color-wow-sidebar: #111318;
+  --color-wow-card: #171a21;
+  --color-wow-border: #292d36;
+  --color-wow-gold: #c9a45c;
+  --color-wow-gold-light: #e8c986;
+  --color-wow-muted: #8b919e;
+  --color-wow-ready: #22c55e;
+  --color-wow-soon: #f59e0b;
+  --color-wow-cooldown: #ef4444;
+}
+
+:root {
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #e5e7eb;
+  background: #0c0e12;
+  color-scheme: dark;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button {
+  cursor: pointer;
+  transition: all 150ms ease;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid #c9a45c;
+  outline-offset: 3px;
+}
+
+::selection {
+  background: #c9a45c;
+  color: #0c0e12;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #111318;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #363b45;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #c9a45c;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 200ms ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
