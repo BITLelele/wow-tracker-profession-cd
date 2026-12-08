@@ -11,10 +11,6 @@ export type CharacterClass =
   | 'Mage'
   | 'Warlock'
   | 'Druid'
-  | 'Death Knight'
-  | 'Monk'
-  | 'Demon Hunter'
-  | 'Evoker'
 
 export type CooldownType = 'fixed' | 'daily'
 

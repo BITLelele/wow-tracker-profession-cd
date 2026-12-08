@@ -10,10 +10,6 @@ export const CHARACTER_CLASSES: CharacterClass[] = [
   'Mage',
   'Warlock',
   'Druid',
-  'Death Knight',
-  'Monk',
-  'Demon Hunter',
-  'Evoker',
 ]
 
 export const CLASS_COLORS: Record<CharacterClass, string> = {
@@ -26,10 +22,6 @@ export const CLASS_COLORS: Record<CharacterClass, string> = {
   Mage: '#69CCF0',
   Warlock: '#9482C9',
   Druid: '#FF7D0A',
-  'Death Knight': '#C41F3B',
-  Monk: '#00FF96',
-  'Demon Hunter': '#A330C9',
-  Evoker: '#33937F',
 }
 
 export const CLASS_ICONS: Record<CharacterClass, string> = {
@@ -42,10 +34,6 @@ export const CLASS_ICONS: Record<CharacterClass, string> = {
   Mage: '❄️',
   Warlock: '🔥',
   Druid: '🌿',
-  'Death Knight': '💀',
-  Monk: '🐉',
-  'Demon Hunter': '😈',
-  Evoker: '🐲',
 }
 
 export const PROFESSIONS = [
